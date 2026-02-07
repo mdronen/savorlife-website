@@ -1,0 +1,17 @@
+<svg width="180" height="50" viewBox="0 0 180 50" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background badge shape -->
+  <rect x="2" y="8" width="176" height="34" rx="17" fill="#d4af37" opacity="0.2"/>
+
+  <!-- Main text -->
+  <text x="12" y="35" font-family="'Segoe UI', Arial, sans-serif" font-size="26" font-weight="800" fill="#d4af37">
+    Savor
+  </text>
+  <text x="85" y="35" font-family="'Segoe UI', Arial, sans-serif" font-size="26" font-weight="800" fill="#ffd700">
+    Life
+  </text>
+
+  <!-- Decorative Christian cross accent -->
+  <circle cx="160" cy="25" r="12" fill="none" stroke="#d4af37" stroke-width="2"/>
+  <line x1="160" y1="16" x2="160" y2="34" stroke="#d4af37" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="153" y1="23" x2="167" y2="23" stroke="#d4af37" stroke-width="2.5" stroke-linecap="round"/>
+</svg>
